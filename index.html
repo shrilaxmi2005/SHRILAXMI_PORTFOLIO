@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Shrilaxmi Hunashal — Computer Science Engineer, aspiring software developer and AI enthusiast." />
+  <meta name="theme-color" content="#0b0b12" />
+  <title>Shrilaxmi Hunashal | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Shrilaxmi home"><span class="brand-mark">S</span><span>shrilaxmi<span class="brand-dot">.</span></span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#internship">Internship</a><a href="#certificates">Certificates</a><a href="#journey">Journey</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle color theme"><i data-lucide="sun-moon"></i></button>
+      <a class="button button-small button-outline header-resume" href="assets/Shrilaxmi_Hunashal_Resume.pdf" download>Resume <i data-lucide="download"></i></a>
+      <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Open navigation"><i data-lucide="menu"></i></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> OPEN TO ENTRY-LEVEL OPPORTUNITIES</div>
+        <p class="hero-kicker">HELLO, I'M</p>
+        <h1>Shrilaxmi<br><span class="gradient-text">Hunashal.</span></h1>
+        <div class="role-line"><span>I'm a </span><span class="typed-word" id="typedWord">Computer Science Engineer</span><span class="type-caret">|</span></div>
+        <p class="hero-description">I enjoy turning ideas into useful digital experiences — combining software development, AI, problem-solving and clear communication.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <i data-lucide="arrow-up-right"></i></a>
+          <a class="button button-ghost" href="#contact">Let's connect <i data-lucide="message-circle"></i></a>
+        </div>
+        <div class="social-row">
+          <a href="https://www.linkedin.com/in/shrilaxmi-hunashal-7745b4326" target="_blank" rel="noreferrer" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+          <a href="https://github.com/shrilaxmi2005" target="_blank" rel="noreferrer" aria-label="GitHub"><i data-lucide="github"></i></a>
+          <a href="mailto:shrilaxmihunashal123@gmail.com" aria-label="Email"><i data-lucide="mail"></i></a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="hero-card">
+          <div class="hero-card-top"><span class="mini-label">CREATIVE MINDSET</span><span class="sparkle">✦</span></div>
+          <img class="profile-photo" src="assets/shrilaxmi-profile.webp" alt="Professional portrait of Shrilaxmi Hunashal" />
+          <div class="hero-card-bottom"><div><strong>Build.</strong><strong>Learn.</strong><strong>Communicate.</strong></div><span class="card-index">PORTFOLIO / 2026</span></div>
+        </div>
+        <div class="floating-chip chip-code"><i data-lucide="code-2"></i> Developer</div>
+        <div class="floating-chip chip-ai"><i data-lucide="brain-circuit"></i> AI Enthusiast</div>
+        <div class="floating-chip chip-spark"><i data-lucide="mic-2"></i> Communicator</div>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="about section-wrap section-space" id="about">
+      <div class="section-heading"><p class="eyebrow">01 / A LITTLE ABOUT ME</p><h2>Curious by nature.<br><span class="muted-heading">Driven to create.</span></h2></div>
+      <div class="about-grid">
+        <div class="about-main"><p class="large-copy">I'm a final-year Computer Science and Engineering student who loves exploring how technology can solve real-world problems.</p><p>My interests span software development, artificial intelligence and building practical applications. I also enjoy presenting ideas, hosting events and connecting with people — experiences that have helped me become a confident communicator and collaborative team member.</p><p>I'm looking forward to starting my professional journey, learning from experienced teams and contributing with curiosity, consistency and a problem-solving mindset.</p></div>
+        <div class="about-facts">
+          <div class="fact-card"><span class="fact-number">01</span><div><strong>Software + AI</strong><small>Exploring practical technology</small></div></div>
+          <div class="fact-card"><span class="fact-number">02</span><div><strong>Communication</strong><small>Presenting, hosting and collaborating</small></div></div>
+          <div class="fact-card"><span class="fact-number">03</span><div><strong>Always learning</strong><small>Building skills through projects</small></div></div>
+          <div class="fact-card location-fact"><i data-lucide="map-pin"></i><span>Vijayapura, Karnataka, India</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills section-wrap section-space" id="skills">
+      <div class="section-heading"><p class="eyebrow">02 / WHAT I WORK WITH</p><h2>Skills & <span class="muted-heading">toolkit.</span></h2><p class="section-intro">A growing toolkit across development, AI and the human side of teamwork.</p></div>
+      <div class="skills-grid">
+        <article class="skill-card"><div class="skill-icon"><i data-lucide="code-2"></i></div><h3>Programming</h3><div class="tag-list"><span>Java</span><span>Python</span><span>C</span><span>JavaScript</span></div></article>
+        <article class="skill-card"><div class="skill-icon"><i data-lucide="panels-top-left"></i></div><h3>Web Development</h3><div class="tag-list"><span>HTML</span><span>CSS</span><span>React</span><span>Node.js</span></div></article>
+        <article class="skill-card"><div class="skill-icon"><i data-lucide="brain-circuit"></i></div><h3>AI & Technology</h3><div class="tag-list"><span>Artificial Intelligence</span><span>Computer Vision</span><span>Generative AI</span><span>Cybersecurity</span></div></article>
+        <article class="skill-card"><div class="skill-icon"><i data-lucide="database"></i></div><h3>Tools & Workflow</h3><div class="tag-list"><span>Git</span><span>GitHub</span><span>MongoDB</span><span>SQL</span></div></article>
+        <article class="skill-card skill-card-wide"><div class="skill-icon"><i data-lucide="users"></i></div><h3>Professional strengths</h3><div class="tag-list"><span>Communication</span><span>Public Speaking</span><span>Team Collaboration</span><span>Adaptability</span><span>Problem-solving</span><span>Event Hosting</span></div></article>
+      </div>
+      <p class="small-note">Skills represent areas I have studied or explored; proficiency varies by technology.</p>
+    </section>
+
+    <section class="projects section-wrap section-space" id="projects">
+      <div class="section-heading projects-heading">
+        <div><p class="eyebrow">03 / SELECTED WORK</p><h2>Ideas turned into <span class="muted-heading">experiences.</span></h2></div>
+        <p class="section-intro">Explore my academic, personal and internship projects. Swipe or use the arrows to discover more.</p>
+      </div>
+      <div class="filter-row" role="group" aria-label="Filter projects">
+        <button class="filter-btn active" data-filter="all">All projects</button>
+        <button class="filter-btn" data-filter="ai">AI &amp; ML</button>
+        <button class="filter-btn" data-filter="web">Web development</button>
+        <button class="filter-btn" data-filter="internship">CODSOFT</button>
+      </div>
+      <div class="project-slider" aria-label="Project carousel">
+        <div class="project-grid" id="projectTrack" tabindex="0">
+          <article class="project-card project-featured" data-category="ai">
+            <div class="project-image-wrap"><img class="project-image" src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Abstract artificial intelligence network visualization" loading="lazy"><span class="image-badge">MAJOR PROJECT</span><span class="image-index">01</span></div>
+            <div class="project-content"><div class="project-meta"><span>AI · DEEP LEARNING</span><span>FEATURED</span></div><h3>Emotion-Based Video Summarization</h3><p>Developing an emotion-aware video analysis pipeline that retrieves meaningful scenes from natural-language queries using deep learning and computer vision.</p><div class="project-tags"><span>Python</span><span>PyTorch</span><span>ConvNeXt-Tiny</span><span>OpenCV</span></div><div class="project-links"><a href="https://github.com/shrilaxmi2005" target="_blank" rel="noopener noreferrer">Explore GitHub profile <i data-lucide="arrow-up-right"></i></a></div></div>
+          </article>
+          <article class="project-card" data-category="ai">
+            <div class="project-image-wrap"><img class="project-image" src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Data analytics dashboard on a computer screen" loading="lazy"><span class="image-badge">AI PROJECT</span><span class="image-index">02</span></div>
+            <div class="project-content"><div class="project-meta"><span>AI · CAREER TECH</span><span>02</span></div><h3>Opportunity Finder AI Agent</h3><p>A Python and Streamlit application that parses resumes, identifies skills and matches candidate profiles with job descriptions gathered through web scraping.</p><div class="project-tags"><span>Python</span><span>Streamlit</span><span>NLP</span><span>Web Scraping</span></div><div class="project-links"><a href="https://github.com/shrilaxmi2005" target="_blank" rel="noopener noreferrer">Explore GitHub profile <i data-lucide="arrow-up-right"></i></a></div></div>
+          </article>
+          <article class="project-card" data-category="web">
+            <div class="project-image-wrap"><img class="project-image" src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Financial planning and expense calculations" loading="lazy"><span class="image-badge">FULL STACK</span><span class="image-index">03</span></div>
+            <div class="project-content"><div class="project-meta"><span>WEB DEVELOPMENT</span><span>03</span></div><h3>Expense Tracker Application</h3><p>A full-stack MERN application for managing income, expenses and financial goals with REST APIs and a responsive React interface.</p><div class="project-tags"><span>React.js</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span></div><div class="project-links"><a href="https://github.com/shrilaxmi2005" target="_blank" rel="noopener noreferrer">Explore GitHub profile <i data-lucide="arrow-up-right"></i></a></div></div>
+          </article>
+          <article class="project-card" data-category="web">
+            <div class="project-image-wrap"><img class="project-image" src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Laptop displaying a web development workspace" loading="lazy"><span class="image-badge">WEB APP</span><span class="image-index">04</span></div>
+            <div class="project-content"><div class="project-meta"><span>JAVASCRIPT · PRODUCTIVITY</span><span>04</span></div><h3>Productivity Gamifier Platform</h3><p>An interactive task-management web application with game-inspired productivity features, points, task tracking and quest-completion logic.</p><div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><div class="project-links"><a href="https://github.com/shrilaxmi2005" target="_blank" rel="noopener noreferrer">Explore GitHub profile <i data-lucide="arrow-up-right"></i></a></div></div>
+          </article>
+          <article class="project-card" data-category="web">
+            <div class="project-image-wrap"><img class="project-image" src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Network server infrastructure lights" loading="lazy"><span class="image-badge">AUTOMATION</span><span class="image-index">05</span></div>
+            <div class="project-content"><div class="project-meta"><span>LINUX · NETWORKING</span><span>05</span></div><h3>Network Connectivity Infrastructure Validator</h3><p>A Bash automation utility that checks network pathways using ICMP diagnostics, exit-status handling and logs to identify connectivity issues.</p><div class="project-tags"><span>Bash</span><span>Unix/Linux</span><span>Networking</span></div><div class="project-links"><a href="https://github.com/shrilaxmi2005" target="_blank" rel="noopener noreferrer">Explore GitHub profile <i data-lucide="arrow-up-right"></i></a></div></div>
+          </article>
+          <article class="project-card" data-category="internship">
+            <div class="project-image-wrap"><img class="project-image" src="https://images.unsplash.com/photo-1611996575749-79a3a250f948?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Board game pieces on a table" loading="lazy"><span class="image-badge">CODSOFT INTERNSHIP</span><span class="image-index">06</span></div>
+            <div class="project-content"><div class="project-meta"><span>GAME DEVELOPMENT</span><span>06</span></div><h3>Tic-Tac-Toe</h3><p>An interactive two-player Tic-Tac-Toe game developed during my one-month CODSOFT internship, with turn-based play and win/draw detection.</p><div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><div class="project-links"><a href="https://github.com/shrilaxmi2005/CODSOFT_TASKNO-2-TICTACTOE-.git" target="_blank" rel="noopener noreferrer">View exact repository <i data-lucide="arrow-up-right"></i></a></div></div>
+          </article>
+          <article class="project-card" data-category="internship ai">
+            <div class="project-image-wrap"><img class="project-image" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Portrait representing face detection and computer vision" loading="lazy"><span class="image-badge">CODSOFT INTERNSHIP</span><span class="image-index">07</span></div>
+            <div class="project-content"><div class="project-meta"><span>COMPUTER VISION</span><span>07</span></div><h3>Face Detection</h3><p>A Python-based beginner computer-vision project developed during my CODSOFT internship to detect faces in visual input.</p><div class="project-tags"><span>Python</span><span>OpenCV</span><span>Computer Vision</span></div><div class="project-links"><a href="https://github.com/shrilaxmi2005/CODSOFT_TASKNO-5-FACEDETECTION.git" target="_blank" rel="noopener noreferrer">View exact repository <i data-lucide="arrow-up-right"></i></a></div></div>
+          </article>
+          <article class="project-card" data-category="internship ai">
+            <div class="project-image-wrap"><img class="project-image" src="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Camera photographing a colorful scene" loading="lazy"><span class="image-badge">CODSOFT INTERNSHIP</span><span class="image-index">08</span></div>
+            <div class="project-content"><div class="project-meta"><span>AI · IMAGE PROCESSING</span><span>08</span></div><h3>Image Captioning</h3><p>An AI-focused project exploring the generation of descriptive text for image content, completed as part of my CODSOFT internship.</p><div class="project-tags"><span>Python</span><span>Deep Learning</span><span>Image Processing</span></div><div class="project-links"><a href="https://github.com/shrilaxmi2005/CODSOFT_IMAGECAPTION_01.git" target="_blank" rel="noopener noreferrer">View exact repository <i data-lucide="arrow-up-right"></i></a></div></div>
+          </article>
+        </div>
+        <div class="project-slider-controls">
+          <div class="slider-progress" aria-hidden="true"><span id="projectProgress"></span></div>
+          <div class="slider-control-group"><span class="slider-count" id="projectCount" aria-live="polite">01 / 08</span><button class="slider-arrow" id="projectPrev" type="button" aria-label="Previous projects"><i data-lucide="arrow-left"></i></button><button class="slider-arrow" id="projectNext" type="button" aria-label="Next projects"><i data-lucide="arrow-right"></i></button></div>
+        </div>
+      </div>
+      <p class="small-note">For projects without a separately supplied repository URL, the button opens my GitHub profile rather than a guessed repository. Project descriptions summarize the work listed in my resume.</p>
+    </section>
+
+    <section class="internship section-wrap section-space" id="internship">
+      <div class="section-heading"><p class="eyebrow">04 / INDUSTRY EXPERIENCE</p><h2>Internship <span class="muted-heading">experience.</span></h2><p class="section-intro">A first step into practical project work and learning through implementation.</p></div>
+      <article class="internship-card"><div class="internship-top"><div><span class="internship-label">ONE-MONTH INTERNSHIP</span><h3>CODSOFT</h3><p class="internship-role">Intern · Project-based learning</p></div><div class="internship-mark">CS</div></div><p>Completed a one-month internship involving hands-on development of beginner-friendly projects, including Tic-Tac-Toe, Face Detection and Image Captioning. The work provided practical exposure to programming, problem-solving and project implementation.</p><div class="internship-project-links"><a href="https://github.com/shrilaxmi2005/CODSOFT_TASKNO-2-TICTACTOE-.git" target="_blank" rel="noreferrer">Tic-Tac-Toe repository ↗</a><a href="https://github.com/shrilaxmi2005/CODSOFT_TASKNO-5-FACEDETECTION.git" target="_blank" rel="noreferrer">Face Detection repository ↗</a><a href="https://github.com/shrilaxmi2005/CODSOFT_IMAGECAPTION_01.git" target="_blank" rel="noreferrer">Image Captioning repository ↗</a></div></article>
+    </section>
+
+    <section class="certificates section-wrap section-space" id="certificates">
+      <div class="section-heading"><p class="eyebrow">05 / VERIFIED LEARNING</p><h2>Certificates & <span class="muted-heading">courses.</span></h2><p class="section-intro">NPTEL certificates are available to open as PDF documents.</p></div>
+      <div class="certificate-grid">
+        <article class="certificate-card"><div class="certificate-icon"><i data-lucide="award"></i></div><span class="certificate-provider">NPTEL · IISc Bengaluru</span><h3>Artificial Intelligence: Concepts and Techniques</h3><p>12-week course · Jul–Oct 2025 · Score: 76%</p><a href="assets/nptel-artificial-intelligence.pdf" target="_blank" rel="noreferrer">View certificate <i data-lucide="external-link"></i></a></article>
+        <article class="certificate-card"><div class="certificate-icon"><i data-lucide="award"></i></div><span class="certificate-provider">NPTEL · IIT Madras</span><h3>Introduction to Machine Learning</h3><p>12-week course · Jan–Apr 2026 · Score: 55%</p><a href="assets/nptel-introduction-to-machine-learning.pdf" target="_blank" rel="noreferrer">View certificate <i data-lucide="external-link"></i></a></article>
+        <article class="certificate-card"><div class="certificate-icon"><i data-lucide="award"></i></div><span class="certificate-provider">NPTEL · IIT Kharagpur</span><h3>Theory and Practice of Modern Cryptography</h3><p>12-week course · Jul–Oct 2026 · Score: 67%</p><a href="assets/nptel-modern-cryptography.pdf" target="_blank" rel="noreferrer">View certificate <i data-lucide="external-link"></i></a></article>
+      </div>
+    </section>
+
+    <section class="journey section-wrap section-space" id="journey">
+      <div class="section-heading"><p class="eyebrow">06 / MY JOURNEY</p><h2>Learning, building <span class="muted-heading">& showing up.</span></h2></div>
+      <div class="timeline">
+        <div class="timeline-item"><span class="timeline-dot"></span><div class="timeline-date">EDUCATION · CURRENT</div><h3>B.E. in Computer Science & Engineering</h3><p>BLDEA's P. G. Halakatti College of Engineering and Technology, Vijayapura — Visvesvaraya Technological University.</p></div>
+        <div class="timeline-item"><span class="timeline-dot"></span><div class="timeline-date">PROJECT EXPERIENCE</div><h3>Academic & personal projects</h3><p>Exploring AI, computer vision and full-stack development through hands-on project work and iterative learning.</p></div>
+        <div class="timeline-item"><span class="timeline-dot"></span><div class="timeline-date">COMMUNICATION & LEADERSHIP</div><h3>Event hosting & public speaking</h3><p>Hosted live events and audience interactions, developing stage confidence, adaptability and communication skills.</p></div>
+        <div class="timeline-item"><span class="timeline-dot"></span><div class="timeline-date">LEARNING & CERTIFICATIONS</div><h3>Continuous upskilling</h3><p>Learning across AI, Generative AI, Java programming and cybersecurity through courses and certifications.</p></div>
+      </div>
+<div><i data-lucide="award"></i><span>Oracle · Generative AI</span></div><div><i data-lucide="award"></i><span>Programming in Java</span></div><div><i data-lucide="award"></i><span>Cybersecurity</span></div></div>
+    </section>
+
+    <section class="contact section-wrap section-space" id="contact">
+      <div class="contact-panel"><div class="contact-copy"><p class="eyebrow">07 / LET'S CONNECT</p><h2>Have an opportunity<br>or an idea? <span class="gradient-text">Let's talk.</span></h2><p>I'm open to entry-level opportunities, internships and conversations around software development, AI and technology.</p><a class="email-link" href="mailto:shrilaxmihunashal123@gmail.com">shrilaxmihunashal123@gmail.com <i data-lucide="arrow-up-right"></i></a>
+          <div class="contact-social-links" aria-label="Find me online">
+            <a href="https://github.com/shrilaxmi2005" target="_blank" rel="noopener noreferrer"><i data-lucide="github"></i> GitHub</a>
+            <a href="https://www.linkedin.com/in/shrilaxmi-hunashal-7745b4326" target="_blank" rel="noopener noreferrer"><i data-lucide="linkedin"></i> LinkedIn</a>
+            <a href="mailto:shrilaxmihunashal123@gmail.com"><i data-lucide="mail"></i> Email</a>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <label for="visitorName">Your name</label><input id="visitorName" name="name" type="text" placeholder="Enter your name" required>
+          <label for="visitorEmail">Your email</label><input id="visitorEmail" name="email" type="email" placeholder="name@example.com" required>
+          <label for="visitorMessage">Message</label><textarea id="visitorMessage" name="message" rows="4" placeholder="Tell me a little about your opportunity..." required></textarea>
+          <button class="button button-primary form-submit" type="submit">Send a message <i data-lucide="send"></i></button>
+          <p class="form-note" id="formNote">This opens your email app with the message ready to send.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-wrap"><a class="brand" href="#home"><span class="brand-mark">S</span><span>shrilaxmi<span class="brand-dot">.</span></span></a><p>Designed & built with curiosity. <span>© <span id="year"></span> Shrilaxmi Hunashal</span></p><a href="#home" class="back-top">Back to top ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
